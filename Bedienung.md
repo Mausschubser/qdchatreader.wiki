@@ -16,12 +16,12 @@ Wenn du noch nie eine Datenbank gesucht hast, dann kommst du mit dem Button **"S
 
 ### Das iTunes Backup nach einer neuen Chat Datenbank durchsuchen   
 ![](Bedienung_QD_ScanBackup-de.png)   
-# Gebe mit **"Suche in..."** den Ort an, in dem dein Backup liegt. Du kannst hier auch die **"iTunes Standard"** Standard-Einstellung wählen.
-# Lasse mit **"Datenbank Scan"** den QD Chat Reader dein Backup durchsuchen. Sobald es eine Chat Datenbank gefunden hat, erscheint sie unten in der Liste. Du kannst bis zum Ende weitersuchen lassen oder mit **"Stopp Scan!"** abbrechen.
-# Wähle eine Datenbank aus der Liste unten aus, indem du auf den Eintrag draufklickst.
-# Speichere diese Datenbank mit **"Speichere unter..."** an einem anderen Ort ab. Sonst kommst du nacher nicht mehr an die Chats, wenn du die Verschlüsselung deines Backups wieder anschaltest.
-# Du kannst diese Datenbank auch direkt benutzen, indem du auf **"Verwende diese"** klickst. Besser ist es aber, wenn du sie dir mit **"Speichere unter..."** wegspeicherst.
-![](Bedienung_QD_SearchDBDialog-de.png)
+* Gebe mit **"Suche in..."** den Ort an, in dem dein Backup liegt. Du kannst hier auch die **"iTunes Standard"** Standard-Einstellung wählen.
+* Lasse mit **"Datenbank Scan"** den QD Chat Reader dein Backup durchsuchen. Sobald es eine Chat Datenbank gefunden hat, erscheint sie unten in der Liste. Du kannst bis zum Ende weitersuchen lassen oder mit **"Stopp Scan!"** abbrechen.
+* Wähle eine Datenbank aus der Liste unten aus, indem du auf den Eintrag draufklickst.
+* Speichere diese Datenbank mit **"Speichere unter..."** an einem anderen Ort ab. Sonst kommst du nacher nicht mehr an die Chats, wenn du die Verschlüsselung deines Backups wieder anschaltest.
+* Du kannst diese Datenbank auch direkt benutzen, indem du auf **"Verwende diese"** klickst. Besser ist es aber, wenn du sie dir mit **"Speichere unter..."** wegspeicherst.
+![](Bedienung_QD_SearchDBDialog-de.png)   
 Durch "Verwende diese" oder "Speichere unter..." beendet sich der Dialog und du bist wieder im Hauptfenster von QD Chat Reader.
 
 ## B: Chat-Partner auswählen 
