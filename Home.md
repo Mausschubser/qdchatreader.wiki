@@ -29,5 +29,6 @@ Enjoy and have fun.
 [» DISCLAIMER](Disclaimer)
 [» ABOUT](About)
 >![](Home_1537580)
+![](Home_image.png)
 (c) 2016 by Mausschubser, a _HimbeeryaSoft_ production presented by _starker Mann_.
 
