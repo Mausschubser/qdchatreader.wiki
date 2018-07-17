@@ -7,7 +7,7 @@ Liebe QD Gemeinde! Das wichtigste an unserem Lieblingsspiel sind nicht Punkte od
 Und da hat sich bei vielen ordentlich was angehäuft. 
 Mit diesem kleinen Programm könnt ihr den QD Chat aus eurem Mobilgerät auf dem PC anzeigen und abspeichern.
 
-Eine **Beschreibung** findet ihr oben unter **[DOCUMENTATION](https://github.com/Mausschubser/qdchatreader/wiki/documentation)**.
+Eine **Beschreibung** findet ihr oben unter **[DOCUMENTATION](https://github.com/Mausschubser/qdchatreader/wiki/documentation.md)**.
 
 Für den **Download** folgt ihr rechts der dicken **[DOWNLOAD](qdchatreader.codeplex.com/releases)** Schaltfläche.
 
