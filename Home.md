@@ -1,4 +1,4 @@
->![](Home_1537086)
+>![](Documentation_QDC3_128)
 # QD Chat Reader
 ## Quizduell Chat aus iPhone/iPad auslesen und speichern
 
