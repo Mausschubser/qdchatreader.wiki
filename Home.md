@@ -9,7 +9,7 @@ Mit diesem kleinen Programm könnt ihr den QD Chat aus eurem Mobilgerät auf dem
 
 Eine **Beschreibung** findet ihr oben unter **[DOCUMENTATION](https://github.com/Mausschubser/qdchatreader/wiki/documentation)**.
 
-Für den **Download** folgt ihr rechts der dicken **[DOWNLOAD](qdchatreader.codeplex.com/releases)** Schaltfläche.
+Für den **Download** folgt ihr rechts der dicken **[DOWNLOAD](https://github.com/Mausschubser/qdchatreader/wiki/documentation/releases)** Schaltfläche.
 
 Viel Spaß und auf noch viele nette Chats.
 
