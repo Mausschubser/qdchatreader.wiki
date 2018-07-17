@@ -15,7 +15,7 @@ Die zuletzt ausgewählte Datenbank wird automatisch geöffnet. Mit dem Button **
 Wenn du noch nie eine Datenbank gesucht hast, dann kommst du mit dem Button **"Scanne Backup..."** auf ein neues Fenster
 
 ### Das iTunes Backup nach einer neuen Chat Datenbank durchsuchen   
-![](Bedienung_QD_ScanBackup-de.png)
+![](Bedienung_QD_ScanBackup-de.png)   
 # Gebe mit **"Suche in..."** den Ort an, in dem dein Backup liegt. Du kannst hier auch die **"iTunes Standard"** Standard-Einstellung wählen.
 # Lasse mit **"Datenbank Scan"** den QD Chat Reader dein Backup durchsuchen. Sobald es eine Chat Datenbank gefunden hat, erscheint sie unten in der Liste. Du kannst bis zum Ende weitersuchen lassen oder mit **"Stopp Scan!"** abbrechen.
 # Wähle eine Datenbank aus der Liste unten aus, indem du auf den Eintrag draufklickst.
