@@ -5,7 +5,7 @@ This program and website is NOT related to FEO Media.
 
 This is a non-commercial non-profit fun-only open-source project. Free for everybody. Enjoy it.
 
-For further license information, please refer to [LICENSE](LICENSE)(https___qdchatreader.codeplex.com_license)
+For further license information, please refer to [LICENSE](LICENSE)
 
 Whodunnit? [» ABOUT](About)
 
