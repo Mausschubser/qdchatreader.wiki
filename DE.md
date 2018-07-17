@@ -38,6 +38,6 @@ Apple hat dein Gerät ordentlich abgesichert. Nur über das Backup kommt man an 
 Nein, FEO ist hier nicht involviert. Es findet auch kein Datenaustausch mit FEO statt. Es wird nur die Datenbank ausgelesen, die beim Backup auf deinen PC gelangt.
 
 ## Wo gibt's mehr Support?
-Komme ins deutsche [QuizCommunity-Forum](www.quizcommunity.de) und chatte mit dem Autor. 
+Komme ins deutsche [QuizCommunity-Forum](http://www.quizcommunity.de) und chatte mit dem Autor. 
 
 
