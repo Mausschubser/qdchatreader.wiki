@@ -7,7 +7,7 @@ Liebe QD Gemeinde! Das wichtigste an unserem Lieblingsspiel sind nicht Punkte od
 Und da hat sich bei vielen ordentlich was angehäuft. 
 Mit diesem kleinen Programm könnt ihr den QD Chat aus eurem Mobilgerät auf dem PC anzeigen und abspeichern.
 
-Eine **Beschreibung** findet ihr unter **[DOCUMENTATION](https://github.com/Mausschubser/qdchatreader/wiki/Documentation)**.
+Eine **Beschreibung** findet ihr unter **[DOCUMENTATION](Documentation)**.
 
 Für den **Download** folgt ihr rechts der dicken **[DOWNLOAD](https://github.com/Mausschubser/qdchatreader/releases)** Schaltfläche.
 
@@ -18,7 +18,7 @@ Viel Spaß und auf noch viele nette Chats.
 The most important thing with our favorite game is not the scoring or leaderboard, but the chat.
 This program allows you to read the chat from your mobile device and store it to your PC.
 
-A **description** is here: **[DOCUMENTATION](https://github.com/Mausschubser/qdchatreader/wiki/Documentation)**.
+A **description** is here: **[DOCUMENTATION](Documentation)**.
 
 For **download** click here: **[DOWNLOAD](https://github.com/Mausschubser/qdchatreader/releases)**.
 
@@ -26,8 +26,8 @@ Enjoy and have fun.
 
 
 
-[» DISCLAIMER](https://github.com/Mausschubser/qdchatreader/wiki/Disclaimer)
-[» ABOUT](https://github.com/Mausschubser/qdchatreader/wiki/About)
+[» DISCLAIMER](Disclaimer)
+[» ABOUT](About)
 >![](Home_1537580)
 (c) 2016 by Mausschubser, a _HimbeeryaSoft_ production presented by _starker Mann_.
 
