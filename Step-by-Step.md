@@ -8,7 +8,7 @@ Here a more detailed description: [unencrypted backup](unencrypted-Backup)
 ## Run QD Chat Reader and seek database 
 The QD Chat Reader assists you finding the chat database in your iTunes backup.
 Run QD Chat Reader. 
-![](Step by Step_QD_MainWindow-en.png)
+![](Step_by_Step_QD_MainWindow-en.png)
 
 ## A: Open database or search for a new one
 The last selected database will be opened automatically. You can select any other existing database with the button **"Select Chat DB"** . 
@@ -16,7 +16,7 @@ The last selected database will be opened automatically. You can select any othe
 In case you never have searched for a database before, you can open the Search & Scan dialog with **"Scan Backup..."** .
 
 ### Search through iTunes Backup for a new database
-![](Step_by_Step_QD_ScanBackup-en.png)
+![](Step_by_Step_QD_SearchDBDialog-en.png)
 1. Use **"Search in..."** to select the location of your backup. You can also select the **"iTunes default"** folder.
 1. Let QD Chat Reader make a **"Database scan"** in your backup. Once it found a chat database, it will be listed in the table below. You can wait until the scan ends automatically, or **"Stop scanning!"** manually.
 1. Pick a database from the list by clicking on it.
