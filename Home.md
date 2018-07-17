@@ -1,7 +1,5 @@
 # ![](Documentation_QDC3_128.png) QD Chat Reader
 ## Quizduell Chat aus iPhone/iPad auslesen und speichern
-
->![](Home_1540757)
 Liebe QD Gemeinde! Das wichtigste an unserem Lieblingsspiel sind nicht Punkte oder Ränge, sondern der Chat. 
 Und da hat sich bei vielen ordentlich was angehäuft. 
 Mit diesem kleinen Programm könnt ihr den QD Chat aus eurem Mobilgerät auf dem PC anzeigen und abspeichern.
