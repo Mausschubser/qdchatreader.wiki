@@ -1,15 +1,15 @@
->![](EN_1537086) 
 # QD Chat Reader Documentation
 **Read out and save the Chat from QuizClash**
-
 
 ### [» Step by Step](Step-by-Step)
 ### [» Installation](Install)
 ### [» Who's that?](About)
 
->![](EN_1540756)
+***
+
 ## What does QD Chat Reader do?
-The QD Chat Reader reads out the QuizClash chat stored on your mobile device and stores it on your PC. It reads the chat database and shows the chats included in it. At the moment, **only iOS 9 devices** are supported and tested.
+The QD Chat Reader reads out the QuizClash chat stored on your mobile device and stores it on your PC. It reads the chat database and shows the chats included in it. At the moment, **only iOS devices** are supported and tested.
+
 ## What does "QD" stand for?
 QD is a commonly used abbreviation for Quizduell, the German version of QuizClash. The German community is the largest for this game.
 
