@@ -1,9 +1,10 @@
->![](DE_1537086) 
 # QD Chat Reader Dokumentation 
 ### [» Schritt für Schritt zur Bedienung](Bedienung)
 ### [» Schritt für Schritt zur Installation](Installation)
 ### [» Von wem is'n das?](About)
->![](DE_1540757)
+
+***
+
 ## Was macht QD Chat Reader?
 Der QD Chat Reader ist dazu da, die im Gerät gespeicherten Quizduell-Chats auf deinen PC zu laden. Er liest die Chat-Datenbank aus, die auf eurem Mobilgerät gespeichert ist und zeigt sie an. Zurzeit ist die Unterstützung **nur für iOS** umgesetzt und getestet.
 
